@@ -1,0 +1,27 @@
+{
+  "files": {
+    "main.css": "/moodle/moodle/blocks/chatbot/client_app/assets/static/css/main.c53f1f3b.css",
+    "main.js": "/moodle/moodle/blocks/chatbot/client_app/assets/static/js/main.5d74ddb9.js",
+    "static/media/imageChatbot.svg": "/moodle/moodle/blocks/chatbot/client_app/assets/static/media/imageChatbot.ee2eb408290f8a70aae060d4e111b9e6.svg",
+    "static/media/imageChatbot3.svg": "/moodle/moodle/blocks/chatbot/client_app/assets/static/media/imageChatbot3.ee2eb408290f8a70aae060d4e111b9e6.svg",
+    "static/media/newChatIcon.svg": "/moodle/moodle/blocks/chatbot/client_app/assets/static/media/newChatIcon.3ed9086388d5e0e23d69315367556496.svg",
+    "static/media/book.svg": "/moodle/moodle/blocks/chatbot/client_app/assets/static/media/book.43a5aa39f343fdfe8f98b548aac58417.svg",
+    "index.html": "/moodle/moodle/blocks/chatbot/client_app/assets/index.html",
+    "static/media/trash.svg": "/moodle/moodle/blocks/chatbot/client_app/assets/static/media/trash.df47dd1d6f4dbb7166b82cd82bb06a96.svg",
+    "static/media/trashHover.svg": "/moodle/moodle/blocks/chatbot/client_app/assets/static/media/trashHover.d5c295b7b4caa029e26d17899aa67c43.svg",
+    "static/media/openSidebar.svg": "/moodle/moodle/blocks/chatbot/client_app/assets/static/media/openSidebar.d653161da86609b043c200f2ee0f16b2.svg",
+    "static/media/closeSidebar.svg": "/moodle/moodle/blocks/chatbot/client_app/assets/static/media/closeSidebar.ae979a8cd607e41396dc54198c1656cc.svg",
+    "static/media/chiudiFinestra.svg": "/moodle/moodle/blocks/chatbot/client_app/assets/static/media/chiudiFinestra.3143750258e4f8a8278f34f379752207.svg",
+    "static/media/rewind.svg": "/moodle/moodle/blocks/chatbot/client_app/assets/static/media/rewind.e97ae77ee3feffc71965456f011b404f.svg",
+    "static/media/invioButton.svg": "/moodle/moodle/blocks/chatbot/client_app/assets/static/media/invioButton.eda18adaa22702aa8c38db2aa266a2b1.svg",
+    "static/media/chiudiFullscreen.svg": "/moodle/moodle/blocks/chatbot/client_app/assets/static/media/chiudiFullscreen.94b95b88b97cde38bbd93ed7f4118e1c.svg",
+    "static/media/ApriFullscreen.svg": "/moodle/moodle/blocks/chatbot/client_app/assets/static/media/ApriFullscreen.9a30113ed3c4913d2ab17d2678aba74d.svg",
+    "static/media/frecciaDownChatbot.svg": "/moodle/moodle/blocks/chatbot/client_app/assets/static/media/frecciaDownChatbot.9b12870540d8916562e22eac810bb116.svg",
+    "main.c53f1f3b.css.map": "/moodle/moodle/blocks/chatbot/client_app/assets/static/css/main.c53f1f3b.css.map",
+    "main.5d74ddb9.js.map": "/moodle/moodle/blocks/chatbot/client_app/assets/static/js/main.5d74ddb9.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c53f1f3b.css",
+    "static/js/main.5d74ddb9.js"
+  ]
+}
